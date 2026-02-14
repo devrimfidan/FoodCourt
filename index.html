@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yemekhane Menüsü / Food Court Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f5f5f7;
+            min-height: 100vh;
+            color: #1d1d1f;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: white;
+            border-radius: 12px;
+            padding: 24px 32px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .header-left h1 {
+            font-size: 28px;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin-bottom: 4px;
+        }
+
+        .header-left p {
+            font-size: 14px;
+            color: #86868b;
+        }
+
+        .header-right {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .lang-btn {
+            padding: 8px 16px;
+            border: 1px solid #d2d2d7;
+            background: white;
+            color: #1d1d1f;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .lang-btn:hover {
+            background: #f5f5f7;
+        }
+
+        .lang-btn.active {
+            background: #0071e3;
+            color: white;
+            border-color: #0071e3;
+        }
+
+        .controls {
+            background: white;
+            border-radius: 12px;
+            padding: 20px 32px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .date-nav {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-btn {
+            width: 36px;
+            height: 36px;
+            border: 1px solid #d2d2d7;
+            background: white;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+            font-size: 18px;
+            color: #1d1d1f;
+        }
+
+        .nav-btn:hover {
+            background: #f5f5f7;
+        }
+
+        .current-date {
+            font-size: 15px;
+            font-weight: 500;
+            color: #1d1d1f;
+            min-width: 140px;
+            text-align: center;
+        }
+
+        .date-input {
+            padding: 8px 12px;
+            border: 1px solid #d2d2d7;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #1d1d1f;
+        }
+
+        .content {
+            display: grid;
+            gap: 16px;
+        }
+
+        .meal-card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+
+        .meal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #f5f5f7;
+        }
+
+        .meal-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1d1d1f;
+        }
+
+        .meal-time {
+            font-size: 14px;
+            color: #86868b;
+        }
+
+        .menu-items {
+            display: grid;
+            gap: 12px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #f5f5f7;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-name {
+            font-size: 15px;
+            color: #1d1d1f;
+            font-weight: 400;
+            flex: 1;
+        }
+
+        .item-badges {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .item-vegan {
+            background: #d1fae5;
+            color: #065f46;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .item-calories {
+            background: #f5f5f7;
+            color: #1d1d1f;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .week-day-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+
+        .week-day-header {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #f5f5f7;
+        }
+
+        .week-meal-section {
+            margin-bottom: 20px;
+        }
+
+        .week-meal-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .week-meal-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #0071e3;
+            margin-bottom: 12px;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 60px 20px;
+            color: #86868b;
+            font-size: 16px;
+        }
+
+        @media (max-width: 968px) {
+            .container {
+                padding: 12px;
+            }
+
+            .header {
+                padding: 20px;
+            }
+
+            .header-left h1 {
+                font-size: 24px;
+            }
+
+            .controls {
+                padding: 16px 20px;
+            }
+
+            .date-nav {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .meal-card, .week-day-card {
+                padding: 16px;
+            }
+
+            .meal-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            .meal-title {
+                font-size: 18px;
+            }
+
+            .item-name {
+                font-size: 14px;
+            }
+
+            .item-badges {
+                margin-top: 8px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header-left h1 {
+                font-size: 20px;
+            }
+
+            /* Keep header content on one line and push language buttons to the right */
+            .header {
+                flex-wrap: nowrap;
+                align-items: center;
+            }
+
+            .header-left {
+                flex: 1;
+            }
+
+            .header-right {
+                width: auto;
+                justify-content: flex-end;
+                margin-left: auto;
+            }
+
+            .current-date {
+                min-width: 100px;
+                font-size: 14px;
+            }
+
+            .menu-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            .item-badges {
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                <h1 id="pageTitle">Yemekhane Menüsü</h1>
+                <p id="pageSubtitle">Günlük menü bilgileri</p>
+            </div>
+            <div class="header-right">
+                <button class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
+                <button class="lang-btn" onclick="setLang('en')">English</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="date-nav">
+                <button class="nav-btn" onclick="changeDate(-1)">‹</button>
+                <input type="date" class="date-input" id="dateInput" onchange="onDateChange()">
+                <button class="nav-btn" onclick="changeDate(1)">›</button>
+            </div>
+        </div>
+
+        <div class="content" id="dailyView">
+            <div class="loading">⏳ Menü yükleniyor...<br>Loading menu...</div>
+        </div>
+    </div>
+
+    <script>
+        let menuData = {};
+        let currentLang = 'tr';
+        let currentDate = new Date();
+
+        const translations = {
+            tr: {
+                pageTitle: 'Yemekhane Menüsü',
+                pageSubtitle: 'Günlük menü bilgileri',
+                today: 'Bugün',
+                breakfast: 'KAHVALTI',
+                lunch: 'ÖĞLE YEMEĞİ',
+                dinner: 'AKŞAM YEMEĞİ',
+                months: ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
+            },
+            en: {
+                pageTitle: 'Food Court Menu',
+                pageSubtitle: 'Daily menu information',
+                today: 'Today',
+                breakfast: 'BREAKFAST',
+                lunch: 'LUNCH',
+                dinner: 'DINNER',
+                months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+            }
+        };
+
+        function formatDateLocal(d) {
+            const y = d.getFullYear();
+            const m = String(d.getMonth() + 1).padStart(2, '0');
+            const day = String(d.getDate()).padStart(2, '0');
+            return `${y}-${m}-${day}`;
+        }
+
+        const dateInput = document.getElementById('dateInput');
+        dateInput.value = formatDateLocal(currentDate);
+
+        async function loadMenuFile() {
+            try {
+                const response = await fetch('menu.json');
+                if (!response.ok) throw new Error('File not found');
+                
+                const jsonData = await response.json();
+                processMenuData(jsonData);
+                renderDailyView();
+            } catch (error) {
+                document.getElementById('dailyView').innerHTML = 
+                    '<div class="loading">⚠️ menu.json dosyası bulunamadı.<br>menu.json file not found.</div>';
+            }
+        }
+
+        function processMenuData(data) {
+            menuData = {};
+            
+            data.forEach(row => {
+                const date = row.Date;
+                const meal = row.Meal;
+                const itemTR = row.Menu_Item_TR;
+                const itemEN = row.Menu_Item_EN;
+                const dietary = row.Dietary || '';
+                const kcal = row.KCAL || '';
+
+                if (!date || !meal || !itemTR) return;
+
+                if (!menuData[date]) {
+                    menuData[date] = {
+                        date: date,
+                        breakfast: [],
+                        lunch: [],
+                        dinner: []
+                    };
+                }
+
+                const item = {
+                    tr: itemTR,
+                    en: itemEN || itemTR,
+                    dietary: dietary,
+                    kcal: kcal
+                };
+
+                const mealNorm = (meal || '').toLowerCase();
+                if (mealNorm.includes('kahvalt') || mealNorm.includes('breakfast')) {
+                    menuData[date].breakfast.push(item);
+                } else if (mealNorm.includes('öğle') || mealNorm.includes('ogle') || mealNorm.includes('lunch')) {
+                    menuData[date].lunch.push(item);
+                } else if (mealNorm.includes('akşam') || mealNorm.includes('aksam') || mealNorm.includes('dinner')) {
+                    menuData[date].dinner.push(item);
+                }
+            });
+        }
+
+        function setLang(lang) {
+            currentLang = lang;
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.textContent.toLowerCase().includes(lang));
+            });
+            
+            const t = translations[lang];
+            document.getElementById('pageTitle').textContent = t.pageTitle;
+            document.getElementById('pageSubtitle').textContent = t.pageSubtitle;
+            renderDailyView();
+        }
+
+        function changeDate(delta) {
+            currentDate.setDate(currentDate.getDate() + delta);
+            dateInput.value = formatDateLocal(currentDate);
+            renderDailyView();
+        }
+
+        function onDateChange() {
+            currentDate = new Date(dateInput.value + 'T12:00:00');
+            renderDailyView();
+        }
+
+        // No separate weekday label; date picker remains between arrows.
+
+        function renderDailyView() {
+            const dateStr = formatDateLocal(currentDate);
+            const dayData = menuData[dateStr];
+            const dailyView = document.getElementById('dailyView');
+            const t = translations[currentLang];
+            
+            if (!dayData) {
+                dailyView.innerHTML = '<div class="loading">Bu tarih için menü bulunamadı<br>No menu found for this date</div>';
+                return;
+            }
+
+            dailyView.innerHTML = `
+                ${renderMealCard(t.breakfast, dayData.breakfast, '08:00 - 10:00')}
+                ${renderMealCard(t.lunch, dayData.lunch, '12:00 - 14:00')}
+                ${renderMealCard(t.dinner, dayData.dinner, '18:00 - 20:00')}
+            `;
+        }
+
+        function renderMealCard(title, items, time) {
+            if (!items || items.length === 0) return '';
+
+            const itemsHtml = items.map(item => {
+                const name = currentLang === 'tr' ? item.tr : item.en;
+                const isVegan = (item.dietary && item.dietary.toLowerCase().includes('vegan')) || 
+                               name.toLowerCase().includes('vegan');
+                
+                return `
+                    <div class="menu-item">
+                        <span class="item-name">${name}</span>
+                        <div class="item-badges">
+                            ${isVegan ? '<span class="item-vegan">🌱 VEGAN</span>' : ''}
+                            ${item.kcal ? `<span class="item-calories">${item.kcal} kcal</span>` : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <div class="meal-card">
+                    <div class="meal-header">
+                        <span class="meal-title">${title}</span>
+                        <span class="meal-time">${time}</span>
+                    </div>
+                    <div class="menu-items">
+                        ${itemsHtml}
+                    </div>
+                </div>
+            `;
+        }
+
+        loadMenuFile();
+    </script>
+</body>
+</html>

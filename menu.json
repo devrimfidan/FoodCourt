@@ -1,0 +1,3298 @@
+[
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SOĞUK KAHVALTI BÜFESİ",
+        "Menu_Item_EN": "COLD BREAKFAST BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "HAŞLANMIŞ YUMURTA",
+        "Menu_Item_EN": "BOILED EGGS",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "OMLET",
+        "Menu_Item_EN": "OMELET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "KAŞARLI OMLET",
+        "Menu_Item_EN": "CHEESE OMELET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SEBZELİ OMLET",
+        "Menu_Item_EN": "VEGETABLE OMELET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "MENEMEN",
+        "Menu_Item_EN": "MENEMEN",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SOSİSLİ",
+        "Menu_Item_EN": "SAUSAGES",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "YUMURTASIZ MENEMEN (VEGAN)",
+        "Menu_Item_EN": "VEGAN MENEMEN",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "BİBER KIZARTMASI  (VEGAN)",
+        "Menu_Item_EN": "FRIED PEPPERS (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "ÇİKOLATALI KRUVASAN",
+        "Menu_Item_EN": "CHOCOLATE CROISSANT",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "PEYNİRLİ SU BÖREĞİ",
+        "Menu_Item_EN": "SU BÖREĞİ WITH CHEESE",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "PATATESLİ RULO BÖREK (VEGAN)",
+        "Menu_Item_EN": "PATATO ROLL BÖREK (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "POĞAÇA",
+        "Menu_Item_EN": "POĞAÇA",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SİMİT  (VEGAN)",
+        "Menu_Item_EN": "SİMİT  (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "YULAF EZMESİ   (VEGAN)",
+        "Menu_Item_EN": "OATMEAL (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "GRANOLA  (VEGAN)",
+        "Menu_Item_EN": "GRANOLA  (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "KÖRİ SOSLU PİLİÇ",
+        "Menu_Item_EN": "CURRY CHICKEN ",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "SEBZE SOTE",
+        "Menu_Item_EN": "VEGETABLE SAUTE",
+        "Dietary": null,
+        "KCAL": 220.0
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "DOMATES ÇORBA",
+        "Menu_Item_EN": "TOMATO SOUP",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "IZGARA KÖFTE/PATATES",
+        "Menu_Item_EN": "GRILLED MEATBALLS AND POTATO",
+        "Dietary": null,
+        "KCAL": 360.0
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "YEŞİL MERCİMEK YEMEĞİ",
+        "Menu_Item_EN": "GREEN LENTIL DISH",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "ERİŞTE MAKARNA",
+        "Menu_Item_EN": "NOODLE",
+        "Dietary": null,
+        "KCAL": 280.0
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "ZY.YOĞURTLU KÖZ BİBER",
+        "Menu_Item_EN": "ROASTED PEPPERS WITH YOGURT AND OLIVE OIL",
+        "Dietary": null,
+        "KCAL": 135.0
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "SALATA BÜFESİ",
+        "Menu_Item_EN": "SALAD BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "TATLI BÜFESİ / MUZLU PUDİNG",
+        "Menu_Item_EN": "DESSERT BUFFET / MILKY DESSERT WITH BANANA SAUCE",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-01",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "MEYVE BÜFESİ",
+        "Menu_Item_EN": "FRUIT BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SOĞUK KAHVALTI BÜFESİ",
+        "Menu_Item_EN": "COLD BREAKFAST BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "HAŞLANMIŞ YUMURTA",
+        "Menu_Item_EN": "BOILED EGGS",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "OMLET",
+        "Menu_Item_EN": "OMELET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "KAŞARLI OMLET",
+        "Menu_Item_EN": "CHEESE OMELET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SEBZELİ OMLET",
+        "Menu_Item_EN": "VEGETABLE OMELET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "MENEMEN",
+        "Menu_Item_EN": "MENEMEN",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SOSİSLİ",
+        "Menu_Item_EN": "SAUSAGES",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "YUMURTASIZ MENEMEN (VEGAN)",
+        "Menu_Item_EN": "VEGAN MENEMEN",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "BİBER KIZARTMASI  (VEGAN)",
+        "Menu_Item_EN": "FRIED PEPPERS (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "ÇİKOLATALI KRUVASAN",
+        "Menu_Item_EN": "CHOCOLATE CROISSANT",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "PEYNİRLİ SU BÖREĞİ",
+        "Menu_Item_EN": "SU BÖREĞİ WITH CHEESE",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "PATATESLİ RULO BÖREK (VEGAN)",
+        "Menu_Item_EN": "PATATO ROLL BÖREK (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "POĞAÇA",
+        "Menu_Item_EN": "POĞAÇA",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SİMİT  (VEGAN)",
+        "Menu_Item_EN": "SİMİT  (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "YULAF EZMESİ   (VEGAN)",
+        "Menu_Item_EN": "OATMEAL (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "GRANOLA  (VEGAN)",
+        "Menu_Item_EN": "GRANOLA  (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "MACAR GULAŞ",
+        "Menu_Item_EN": "MEAT WITH VEGETABLES SAUTE",
+        "Dietary": null,
+        "KCAL": 300.0
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "BEZELYE YEMEĞİ",
+        "Menu_Item_EN": "PEA DISH",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "EZOGELİN ÇORBASI",
+        "Menu_Item_EN": "LENTIL SOUP",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "PİLİÇ BEĞENDİ",
+        "Menu_Item_EN": "CHICKEN WITH EGGPLANT PUREE",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "PATATES MUSAKKA",
+        "Menu_Item_EN": "POTATOES DISH(VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "MISIRLI PİLAV",
+        "Menu_Item_EN": "RICE WITH CORN",
+        "Dietary": null,
+        "KCAL": 300.0
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "ZY.ISPANAK ",
+        "Menu_Item_EN": "SPINACH WITH OLIVE OILAND YOGURT",
+        "Dietary": null,
+        "KCAL": 120.0
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "SALATA BÜFESİ",
+        "Menu_Item_EN": "SALAD BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "TATLI BÜFESİ / CEVİZ TATLISI",
+        "Menu_Item_EN": "DESSERT BUFFET / WALNUT DESSERT",
+        "Dietary": null,
+        "KCAL": 260.0
+    },
+    {
+        "Date": "2026-01-02",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "MEYVE BÜFESİ",
+        "Menu_Item_EN": "FRUIT BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "COLD BREAKFAST BUFFET",
+        "Menu_Item_EN": "COLD BREAKFAST BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "BOILED EGGS",
+        "Menu_Item_EN": "BOILED EGGS",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "POĞAÇA",
+        "Menu_Item_EN": "POĞAÇA",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SİMİT (VEGAN)",
+        "Menu_Item_EN": "SİMİT (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "PİLİÇ BAGET",
+        "Menu_Item_EN": "CHICKEN DISH",
+        "Dietary": null,
+        "KCAL": 300.0
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "KABAK KALYE",
+        "Menu_Item_EN": "ZUCHİNNİ DISH",
+        "Dietary": null,
+        "KCAL": 210.0
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "TEL ŞEHRİYE ÇORBASI",
+        "Menu_Item_EN": "VERMICELLI SOUP",
+        "Dietary": null,
+        "KCAL": 170.0
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "ORMAN KEBABI",
+        "Menu_Item_EN": "MEAT KEBAP WITH VEGETABLES SAUTE",
+        "Dietary": null,
+        "KCAL": 300.0
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "BARBUNYA YEMEĞİ",
+        "Menu_Item_EN": "KIDNEY BEAN DISH",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "BULGUR PİLAVI",
+        "Menu_Item_EN": "CRACKED WHEAT PİLAF",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "ZY.RATATÜ SEBZE",
+        "Menu_Item_EN": "MIXED FRIYING WITH OLIVE OIL",
+        "Dietary": null,
+        "KCAL": 135.0
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "SALATA BÜFESİ",
+        "Menu_Item_EN": "SALAD BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "TATLI BÜFESİ / SUPANGLE",
+        "Menu_Item_EN": "DESSERT BUFFET / CHOCOLATE DESSERT",
+        "Dietary": null,
+        "KCAL": 190.0
+    },
+    {
+        "Date": "2026-01-03",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "MEYVE BÜFESİ",
+        "Menu_Item_EN": "FRUIT BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "COLD BREAKFAST BUFFET",
+        "Menu_Item_EN": "COLD BREAKFAST BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "BOILED EGGS",
+        "Menu_Item_EN": "BOILED EGGS",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "POĞAÇA",
+        "Menu_Item_EN": "POĞAÇA",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "SİMİT (VEGAN)",
+        "Menu_Item_EN": "SİMİT (VEGAN)",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "PÜRELİ ET SOTE",
+        "Menu_Item_EN": "MEAT WITH  PUREE",
+        "Dietary": null,
+        "KCAL": 330.0
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "BÖRÜLCE YEMEĞİ",
+        "Menu_Item_EN": "BLACK EYE PEAS",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "TARHANA ÇORBA",
+        "Menu_Item_EN": "TARHANA SOUP",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "PİLİÇ TANDIR",
+        "Menu_Item_EN": "CHICKEN DISH",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "DOMATESLİ BROKOLİ",
+        "Menu_Item_EN": " BROCCOLİ DİSH",
+        "Dietary": null,
+        "KCAL": 210.0
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "BURGU MAKARNA",
+        "Menu_Item_EN": "PASTA",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "ZY. HAVUÇ KALYE",
+        "Menu_Item_EN": "CARROT WITH OLIVE OIL",
+        "Dietary": null,
+        "KCAL": 110.0
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "SALATA BÜFESİ",
+        "Menu_Item_EN": "SALAD BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "TATLI BÜFESİ / KELMAPAŞA ",
+        "Menu_Item_EN": "DESSERT BUFFET / DESSERT MADE OF DOUGH SYRUP",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-04",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "MEYVE BÜFESİ",
+        "Menu_Item_EN": "FRUIT BUFFET",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Granola",
+        "Menu_Item_EN": "Granola",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yumurtasız Menemen",
+        "Menu_Item_EN": "Vegan Menemen",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Biber Kızartması",
+        "Menu_Item_EN": "Fried Peppers",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Kavurma",
+        "Menu_Item_EN": "Chicken Kavurma",
+        "Dietary": null,
+        "KCAL": 315.0
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Taze Fasulye Yemeği",
+        "Menu_Item_EN": "Green Bean Dish",
+        "Dietary": null,
+        "KCAL": 215.0
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mercimek Çorba",
+        "Menu_Item_EN": "Lentil Soup",
+        "Dietary": null,
+        "KCAL": 165.0
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Et Döner/Patates",
+        "Menu_Item_EN": "Beef Döner and Potato",
+        "Dietary": null,
+        "KCAL": 345.0
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Nohut Yemeği",
+        "Menu_Item_EN": "Chickpea Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Pirinç Pilavı",
+        "Menu_Item_EN": "Rice Pilaf",
+        "Dietary": null,
+        "KCAL": 290.0
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.İmam Bayıldı",
+        "Menu_Item_EN": "Imam Bayildi (Olive Oil Eggplant)",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-05",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sütlü Revani",
+        "Menu_Item_EN": "Milky Revani",
+        "Dietary": null,
+        "KCAL": 230.0
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yulaf Ezmesi",
+        "Menu_Item_EN": "Oatmeal",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Poğaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Peynirli Su Böreği",
+        "Menu_Item_EN": "Su Böreği with Cheese",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Sosisli",
+        "Menu_Item_EN": "Sosisli",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Ekşili Köfte",
+        "Menu_Item_EN": "Meatballs in Sour Sauce",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Yeşil Mercimek Yemeği",
+        "Menu_Item_EN": "Green Lentil Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Domates Çorbası",
+        "Menu_Item_EN": "Tomato Soup",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çıtır Piliç/Parmak Patates",
+        "Menu_Item_EN": "Crispy Chicken and French Fries",
+        "Dietary": null,
+        "KCAL": 340.0
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ispanak Yemeği",
+        "Menu_Item_EN": "Spinach Dish",
+        "Dietary": null,
+        "KCAL": 235.0
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sebzeli Burgu Makarna",
+        "Menu_Item_EN": "Fusilli with Vegetables",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Amerikan Salatası",
+        "Menu_Item_EN": "American Salad",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-06",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Keşkül",
+        "Menu_Item_EN": "Keskul",
+        "Dietary": null,
+        "KCAL": 190.0
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Patatesli Rulo Börek",
+        "Menu_Item_EN": "Potato Roll Börek",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Çikolatalı Kruvasan",
+        "Menu_Item_EN": "Chocolate Croissant",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Kremalı Mantarlı Piliç Izgara",
+        "Menu_Item_EN": "Grilled Chicken with Creamy Mushroom",
+        "Dietary": null,
+        "KCAL": 345.0
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Mevsim Türlü",
+        "Menu_Item_EN": "Seasonal Mixed Vegetable Stew",
+        "Dietary": null,
+        "KCAL": 220.0
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Düğün Çorba",
+        "Menu_Item_EN": "Wedding Soup",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Etli Elbasan Tava",
+        "Menu_Item_EN": "Elbasan Pan with Meat",
+        "Dietary": null,
+        "KCAL": 355.0
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Kuru Fasulye",
+        "Menu_Item_EN": "Beans Stew",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Meyhane Pilavı",
+        "Menu_Item_EN": "Meyhane Pilaf",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Hardallı Patates Salatası",
+        "Menu_Item_EN": "Mustard Potato Salad",
+        "Dietary": null,
+        "KCAL": 155.0
+    },
+    {
+        "Date": "2026-01-07",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Şekerpare",
+        "Menu_Item_EN": "Sekerpare",
+        "Dietary": null,
+        "KCAL": 250.0
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Omlet",
+        "Menu_Item_EN": "Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Tas Kebabı",
+        "Menu_Item_EN": "Tas Kebab",
+        "Dietary": null,
+        "KCAL": 330.0
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Bezelye Yemeği",
+        "Menu_Item_EN": "Pea Dish",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ezogelin Çorba",
+        "Menu_Item_EN": "Ezogelin Soup",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Soya Soslu Susamlı Piliç But",
+        "Menu_Item_EN": "Chicken Drumstick with Soy and Sesame",
+        "Dietary": null,
+        "KCAL": 320.0
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mantar Sote",
+        "Menu_Item_EN": "Mushroom Saute",
+        "Dietary": null,
+        "KCAL": 250.0
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Penne Makarna",
+        "Menu_Item_EN": "Penne Pasta",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Humus",
+        "Menu_Item_EN": "Hummus",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-08",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çilekli Puding",
+        "Menu_Item_EN": "Strawberry Pudding",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Kaşarlı Omlet",
+        "Menu_Item_EN": "Cheese Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Emense",
+        "Menu_Item_EN": "Chicken Emince",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Karnabahar Yemeği",
+        "Menu_Item_EN": "Cauliflower Dish",
+        "Dietary": null,
+        "KCAL": 225.0
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Tarhana Çorba",
+        "Menu_Item_EN": "Tarhana Soup",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Hasanpaşa Köfte",
+        "Menu_Item_EN": "Hasanpaşa Meatballs",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Börülce Yemeği",
+        "Menu_Item_EN": "Black Eyed Pea Dish",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ankara Pilavı",
+        "Menu_Item_EN": "Ankara Pilaf",
+        "Dietary": null,
+        "KCAL": 290.0
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Havuç Tarator",
+        "Menu_Item_EN": "Carrot Tarator",
+        "Dietary": null,
+        "KCAL": 120.0
+    },
+    {
+        "Date": "2026-01-09",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Kabak Tatlısı",
+        "Menu_Item_EN": "Pumpkin Dessert",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yulaf Ezmesi",
+        "Menu_Item_EN": "Oatmeal",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Sebzeli Omlet",
+        "Menu_Item_EN": "Vegetable Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Çoban Kavurma",
+        "Menu_Item_EN": "Shepherd's Saute",
+        "Dietary": null,
+        "KCAL": 300.0
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Nohut Yemeği",
+        "Menu_Item_EN": "Chickpea Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mercimek Çorbası",
+        "Menu_Item_EN": "Lentil Soup",
+        "Dietary": null,
+        "KCAL": 165.0
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Köri Soslu Tavuk Sote",
+        "Menu_Item_EN": "Chicken Saute with Curry Sauce",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Taze Fasulye Yemeği",
+        "Menu_Item_EN": "Green Bean Dish",
+        "Dietary": null,
+        "KCAL": 215.0
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Melek Pilavı",
+        "Menu_Item_EN": "Melek Pilaf",
+        "Dietary": null,
+        "KCAL": 280.0
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Karışık Kızartma",
+        "Menu_Item_EN": "Mixed Fried Vegetables with Olive Oil",
+        "Dietary": null,
+        "KCAL": 150.0
+    },
+    {
+        "Date": "2026-01-10",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çikolatalı Şarlot",
+        "Menu_Item_EN": "Chocolate Charlotte",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Roti",
+        "Menu_Item_EN": "Rotisserie Chicken",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Patates Yemeği",
+        "Menu_Item_EN": "Potato Dish",
+        "Dietary": null,
+        "KCAL": 260.0
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Domates Çorba",
+        "Menu_Item_EN": "Tomato Soup",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sebzeli Kebap",
+        "Menu_Item_EN": "Vegetable Kebab",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Yeşil Mercimek",
+        "Menu_Item_EN": "Green Lentil",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Bulgur Pilavı",
+        "Menu_Item_EN": "Cracked Wheat Pilaf",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Köz Biberli Mısır Salata",
+        "Menu_Item_EN": "Corn Salad with Roasted Peppers and Olive Oil",
+        "Dietary": null,
+        "KCAL": 120.0
+    },
+    {
+        "Date": "2026-01-11",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Meyveli Muhallebi",
+        "Menu_Item_EN": "Fruit Custard",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Granola",
+        "Menu_Item_EN": "Granola",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yumurtasız Menemen",
+        "Menu_Item_EN": "Vegan Menemen",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Biber Kızartması",
+        "Menu_Item_EN": "Fried Peppers",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Kavurma",
+        "Menu_Item_EN": "Chicken Kavurma",
+        "Dietary": null,
+        "KCAL": 315.0
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Taze Fasulye Yemeği",
+        "Menu_Item_EN": "Green Bean Dish",
+        "Dietary": null,
+        "KCAL": 215.0
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mercimek Çorba",
+        "Menu_Item_EN": "Lentil Soup",
+        "Dietary": null,
+        "KCAL": 165.0
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Et Döner/Patates",
+        "Menu_Item_EN": "Beef Döner and Potato",
+        "Dietary": null,
+        "KCAL": 345.0
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Nohut Yemeği",
+        "Menu_Item_EN": "Chickpea Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Pirinç Pilavı",
+        "Menu_Item_EN": "Rice Pilaf",
+        "Dietary": null,
+        "KCAL": 290.0
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.İmam Bayıldı",
+        "Menu_Item_EN": "Imam Bayildi (Olive Oil Eggplant)",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-12",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sütlü Revani",
+        "Menu_Item_EN": "Milky Revani",
+        "Dietary": null,
+        "KCAL": 230.0
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yulaf Ezmesi",
+        "Menu_Item_EN": "Oatmeal",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Poğaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Peynirli Su Böreği",
+        "Menu_Item_EN": "Su Böreği with Cheese",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Sosisli",
+        "Menu_Item_EN": "Sosisli",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Ekşili Köfte",
+        "Menu_Item_EN": "Meatballs in Sour Sauce",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Yeşil Mercimek Yemeği",
+        "Menu_Item_EN": "Green Lentil Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Domates Çorbası",
+        "Menu_Item_EN": "Tomato Soup",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çıtır Piliç/Parmak Patates",
+        "Menu_Item_EN": "Crispy Chicken and French Fries",
+        "Dietary": null,
+        "KCAL": 340.0
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ispanak Yemeği",
+        "Menu_Item_EN": "Spinach Dish",
+        "Dietary": null,
+        "KCAL": 235.0
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sebzeli Burgu Makarna",
+        "Menu_Item_EN": "Fusilli with Vegetables",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Amerikan Salatası",
+        "Menu_Item_EN": "American Salad",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-13",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Keşkül",
+        "Menu_Item_EN": "Keskul",
+        "Dietary": null,
+        "KCAL": 190.0
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Patatesli Rulo Börek",
+        "Menu_Item_EN": "Potato Roll Börek",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Çikolatalı Kruvasan",
+        "Menu_Item_EN": "Chocolate Croissant",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Kremalı Mantarlı Piliç Izgara",
+        "Menu_Item_EN": "Grilled Chicken with Creamy Mushroom",
+        "Dietary": null,
+        "KCAL": 345.0
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Mevsim Türlü",
+        "Menu_Item_EN": "Seasonal Mixed Vegetable Stew",
+        "Dietary": null,
+        "KCAL": 220.0
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Düğün Çorba",
+        "Menu_Item_EN": "Wedding Soup",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Etli Elbasan Tava",
+        "Menu_Item_EN": "Elbasan Pan with Meat",
+        "Dietary": null,
+        "KCAL": 355.0
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Kuru Fasulye",
+        "Menu_Item_EN": "Beans Stew",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Meyhane Pilavı",
+        "Menu_Item_EN": "Meyhane Pilaf",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Hardallı Patates Salatası",
+        "Menu_Item_EN": "Mustard Potato Salad",
+        "Dietary": null,
+        "KCAL": 155.0
+    },
+    {
+        "Date": "2026-01-14",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Şekerpare",
+        "Menu_Item_EN": "Sekerpare",
+        "Dietary": null,
+        "KCAL": 250.0
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Omlet",
+        "Menu_Item_EN": "Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Tas Kebabı",
+        "Menu_Item_EN": "Tas Kebab",
+        "Dietary": null,
+        "KCAL": 330.0
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Bezelye Yemeği",
+        "Menu_Item_EN": "Pea Dish",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ezogelin Çorba",
+        "Menu_Item_EN": "Ezogelin Soup",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Soya Soslu Susamlı Piliç But",
+        "Menu_Item_EN": "Chicken Drumstick with Soy and Sesame",
+        "Dietary": null,
+        "KCAL": 320.0
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mantar Sote",
+        "Menu_Item_EN": "Mushroom Saute",
+        "Dietary": null,
+        "KCAL": 250.0
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Penne Makarna",
+        "Menu_Item_EN": "Penne Pasta",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Humus",
+        "Menu_Item_EN": "Hummus",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-15",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çilekli Puding",
+        "Menu_Item_EN": "Strawberry Pudding",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Kaşarlı Omlet",
+        "Menu_Item_EN": "Cheese Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Emense",
+        "Menu_Item_EN": "Chicken Emince",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Karnabahar Yemeği",
+        "Menu_Item_EN": "Cauliflower Dish",
+        "Dietary": null,
+        "KCAL": 225.0
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Tarhana Çorba",
+        "Menu_Item_EN": "Tarhana Soup",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Hasanpaşa Köfte",
+        "Menu_Item_EN": "Hasanpaşa Meatballs",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Börülce Yemeği",
+        "Menu_Item_EN": "Black Eyed Pea Dish",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ankara Pilavı",
+        "Menu_Item_EN": "Ankara Pilaf",
+        "Dietary": null,
+        "KCAL": 290.0
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Havuç Tarator",
+        "Menu_Item_EN": "Carrot Tarator",
+        "Dietary": null,
+        "KCAL": 120.0
+    },
+    {
+        "Date": "2026-01-16",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Kabak Tatlısı",
+        "Menu_Item_EN": "Pumpkin Dessert",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yulaf Ezmesi",
+        "Menu_Item_EN": "Oatmeal",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Sebzeli Omlet",
+        "Menu_Item_EN": "Vegetable Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Çoban Kavurma",
+        "Menu_Item_EN": "Shepherd's Saute",
+        "Dietary": null,
+        "KCAL": 300.0
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Nohut Yemeği",
+        "Menu_Item_EN": "Chickpea Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mercimek Çorbası",
+        "Menu_Item_EN": "Lentil Soup",
+        "Dietary": null,
+        "KCAL": 165.0
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Köri Soslu Tavuk Sote",
+        "Menu_Item_EN": "Chicken Saute with Curry Sauce",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Taze Fasulye Yemeği",
+        "Menu_Item_EN": "Green Bean Dish",
+        "Dietary": null,
+        "KCAL": 215.0
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Melek Pilavı",
+        "Menu_Item_EN": "Melek Pilaf",
+        "Dietary": null,
+        "KCAL": 280.0
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Karışık Kızartma",
+        "Menu_Item_EN": "Mixed Fried Vegetables with Olive Oil",
+        "Dietary": null,
+        "KCAL": 150.0
+    },
+    {
+        "Date": "2026-01-17",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çikolatalı Şarlot",
+        "Menu_Item_EN": "Chocolate Charlotte",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Roti",
+        "Menu_Item_EN": "Rotisserie Chicken",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Patates Yemeği",
+        "Menu_Item_EN": "Potato Dish",
+        "Dietary": null,
+        "KCAL": 260.0
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Domates Çorba",
+        "Menu_Item_EN": "Tomato Soup",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sebzeli Kebap",
+        "Menu_Item_EN": "Vegetable Kebab",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Yeşil Mercimek",
+        "Menu_Item_EN": "Green Lentil",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Bulgur Pilavı",
+        "Menu_Item_EN": "Cracked Wheat Pilaf",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Köz Biberli Mısır Salata",
+        "Menu_Item_EN": "Corn Salad with Roasted Peppers and Olive Oil",
+        "Dietary": null,
+        "KCAL": 120.0
+    },
+    {
+        "Date": "2026-01-18",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Meyveli Muhallebi",
+        "Menu_Item_EN": "Fruit Custard",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Granola",
+        "Menu_Item_EN": "Granola",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yumurtasız Menemen",
+        "Menu_Item_EN": "Vegan Menemen",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Biber Kızartması",
+        "Menu_Item_EN": "Fried Peppers",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Kavurma",
+        "Menu_Item_EN": "Chicken Kavurma",
+        "Dietary": null,
+        "KCAL": 315.0
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Taze Fasulye Yemeği",
+        "Menu_Item_EN": "Green Bean Dish",
+        "Dietary": null,
+        "KCAL": 215.0
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mercimek Çorba",
+        "Menu_Item_EN": "Lentil Soup",
+        "Dietary": null,
+        "KCAL": 165.0
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Et Döner/Patates",
+        "Menu_Item_EN": "Beef Döner and Potato",
+        "Dietary": null,
+        "KCAL": 345.0
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Nohut Yemeği",
+        "Menu_Item_EN": "Chickpea Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Pirinç Pilavı",
+        "Menu_Item_EN": "Rice Pilaf",
+        "Dietary": null,
+        "KCAL": 290.0
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.İmam Bayıldı",
+        "Menu_Item_EN": "Imam Bayildi (Olive Oil Eggplant)",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-19",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sütlü Revani",
+        "Menu_Item_EN": "Milky Revani",
+        "Dietary": null,
+        "KCAL": 230.0
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yulaf Ezmesi",
+        "Menu_Item_EN": "Oatmeal",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Poğaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Peynirli Su Böreği",
+        "Menu_Item_EN": "Su Böreği with Cheese",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Sosisli",
+        "Menu_Item_EN": "Sosisli",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Ekşili Köfte",
+        "Menu_Item_EN": "Meatballs in Sour Sauce",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Yeşil Mercimek Yemeği",
+        "Menu_Item_EN": "Green Lentil Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Domates Çorbası",
+        "Menu_Item_EN": "Tomato Soup",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çıtır Piliç/Parmak Patates",
+        "Menu_Item_EN": "Crispy Chicken and French Fries",
+        "Dietary": null,
+        "KCAL": 340.0
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ispanak Yemeği",
+        "Menu_Item_EN": "Spinach Dish",
+        "Dietary": null,
+        "KCAL": 235.0
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sebzeli Burgu Makarna",
+        "Menu_Item_EN": "Fusilli with Vegetables",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Amerikan Salatası",
+        "Menu_Item_EN": "American Salad",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-20",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Keşkül",
+        "Menu_Item_EN": "Keskul",
+        "Dietary": null,
+        "KCAL": 190.0
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Patatesli Rulo Börek",
+        "Menu_Item_EN": "Potato Roll Börek",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Çikolatalı Kruvasan",
+        "Menu_Item_EN": "Chocolate Croissant",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Kremalı Mantarlı Piliç Izgara",
+        "Menu_Item_EN": "Grilled Chicken with Creamy Mushroom",
+        "Dietary": null,
+        "KCAL": 345.0
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Mevsim Türlü",
+        "Menu_Item_EN": "Seasonal Mixed Vegetable Stew",
+        "Dietary": null,
+        "KCAL": 220.0
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Düğün Çorba",
+        "Menu_Item_EN": "Wedding Soup",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Etli Elbasan Tava",
+        "Menu_Item_EN": "Elbasan Pan with Meat",
+        "Dietary": null,
+        "KCAL": 355.0
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Kuru Fasulye",
+        "Menu_Item_EN": "Beans Stew",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Meyhane Pilavı",
+        "Menu_Item_EN": "Meyhane Pilaf",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Hardallı Patates Salatası",
+        "Menu_Item_EN": "Mustard Potato Salad",
+        "Dietary": null,
+        "KCAL": 155.0
+    },
+    {
+        "Date": "2026-01-21",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Şekerpare",
+        "Menu_Item_EN": "Sekerpare",
+        "Dietary": null,
+        "KCAL": 250.0
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Omlet",
+        "Menu_Item_EN": "Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Tas Kebabı",
+        "Menu_Item_EN": "Tas Kebab",
+        "Dietary": null,
+        "KCAL": 330.0
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Bezelye Yemeği",
+        "Menu_Item_EN": "Pea Dish",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ezogelin Çorba",
+        "Menu_Item_EN": "Ezogelin Soup",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Soya Soslu Susamlı Piliç But",
+        "Menu_Item_EN": "Chicken Drumstick with Soy and Sesame",
+        "Dietary": null,
+        "KCAL": 320.0
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mantar Sote",
+        "Menu_Item_EN": "Mushroom Saute",
+        "Dietary": null,
+        "KCAL": 250.0
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Penne Makarna",
+        "Menu_Item_EN": "Penne Pasta",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Humus",
+        "Menu_Item_EN": "Hummus",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-22",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çilekli Puding",
+        "Menu_Item_EN": "Strawberry Pudding",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Kaşarlı Omlet",
+        "Menu_Item_EN": "Cheese Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Emense",
+        "Menu_Item_EN": "Chicken Emince",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Karnabahar Yemeği",
+        "Menu_Item_EN": "Cauliflower Dish",
+        "Dietary": null,
+        "KCAL": 225.0
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Tarhana Çorba",
+        "Menu_Item_EN": "Tarhana Soup",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Hasanpaşa Köfte",
+        "Menu_Item_EN": "Hasanpaşa Meatballs",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Börülce Yemeği",
+        "Menu_Item_EN": "Black Eyed Pea Dish",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ankara Pilavı",
+        "Menu_Item_EN": "Ankara Pilaf",
+        "Dietary": null,
+        "KCAL": 290.0
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Havuç Tarator",
+        "Menu_Item_EN": "Carrot Tarator",
+        "Dietary": null,
+        "KCAL": 120.0
+    },
+    {
+        "Date": "2026-01-23",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Kabak Tatlısı",
+        "Menu_Item_EN": "Pumpkin Dessert",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yulaf Ezmesi",
+        "Menu_Item_EN": "Oatmeal",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Sebzeli Omlet",
+        "Menu_Item_EN": "Vegetable Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Çoban Kavurma",
+        "Menu_Item_EN": "Shepherd's Saute",
+        "Dietary": null,
+        "KCAL": 300.0
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Nohut Yemeği",
+        "Menu_Item_EN": "Chickpea Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mercimek Çorbası",
+        "Menu_Item_EN": "Lentil Soup",
+        "Dietary": null,
+        "KCAL": 165.0
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Köri Soslu Tavuk Sote",
+        "Menu_Item_EN": "Chicken Saute with Curry Sauce",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Taze Fasulye Yemeği",
+        "Menu_Item_EN": "Green Bean Dish",
+        "Dietary": null,
+        "KCAL": 215.0
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Melek Pilavı",
+        "Menu_Item_EN": "Melek Pilaf",
+        "Dietary": null,
+        "KCAL": 280.0
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Karışık Kızartma",
+        "Menu_Item_EN": "Mixed Fried Vegetables with Olive Oil",
+        "Dietary": null,
+        "KCAL": 150.0
+    },
+    {
+        "Date": "2026-01-24",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çikolatalı Şarlot",
+        "Menu_Item_EN": "Chocolate Charlotte",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Roti",
+        "Menu_Item_EN": "Rotisserie Chicken",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Patates Yemeği",
+        "Menu_Item_EN": "Potato Dish",
+        "Dietary": null,
+        "KCAL": 260.0
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Domates Çorba",
+        "Menu_Item_EN": "Tomato Soup",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sebzeli Kebap",
+        "Menu_Item_EN": "Vegetable Kebab",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Yeşil Mercimek",
+        "Menu_Item_EN": "Green Lentil",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Bulgur Pilavı",
+        "Menu_Item_EN": "Cracked Wheat Pilaf",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Köz Biberli Mısır Salata",
+        "Menu_Item_EN": "Corn Salad with Roasted Peppers and Olive Oil",
+        "Dietary": null,
+        "KCAL": 120.0
+    },
+    {
+        "Date": "2026-01-25",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Meyveli Muhallebi",
+        "Menu_Item_EN": "Fruit Custard",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Granola",
+        "Menu_Item_EN": "Granola",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yumurtasız Menemen",
+        "Menu_Item_EN": "Vegan Menemen",
+        "Dietary": "Vegan",
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Biber Kızartması",
+        "Menu_Item_EN": "Fried Peppers",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Kavurma",
+        "Menu_Item_EN": "Chicken Kavurma",
+        "Dietary": null,
+        "KCAL": 315.0
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Taze Fasulye Yemeği",
+        "Menu_Item_EN": "Green Bean Dish",
+        "Dietary": null,
+        "KCAL": 215.0
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mercimek Çorba",
+        "Menu_Item_EN": "Lentil Soup",
+        "Dietary": null,
+        "KCAL": 165.0
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Et Döner/Patates",
+        "Menu_Item_EN": "Beef Döner and Potato",
+        "Dietary": null,
+        "KCAL": 345.0
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Nohut Yemeği",
+        "Menu_Item_EN": "Chickpea Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Pirinç Pilavı",
+        "Menu_Item_EN": "Rice Pilaf",
+        "Dietary": null,
+        "KCAL": 290.0
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.İmam Bayıldı",
+        "Menu_Item_EN": "Imam Bayildi (Olive Oil Eggplant)",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-26",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sütlü Revani",
+        "Menu_Item_EN": "Milky Revani",
+        "Dietary": null,
+        "KCAL": 230.0
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yulaf Ezmesi",
+        "Menu_Item_EN": "Oatmeal",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Poğaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Peynirli Su Böreği",
+        "Menu_Item_EN": "Su Böreği with Cheese",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Sosisli",
+        "Menu_Item_EN": "Sosisli",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Ekşili Köfte",
+        "Menu_Item_EN": "Meatballs in Sour Sauce",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Yeşil Mercimek Yemeği",
+        "Menu_Item_EN": "Green Lentil Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Domates Çorbası",
+        "Menu_Item_EN": "Tomato Soup",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çıtır Piliç/Parmak Patates",
+        "Menu_Item_EN": "Crispy Chicken and French Fries",
+        "Dietary": null,
+        "KCAL": 340.0
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ispanak Yemeği",
+        "Menu_Item_EN": "Spinach Dish",
+        "Dietary": null,
+        "KCAL": 235.0
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Sebzeli Burgu Makarna",
+        "Menu_Item_EN": "Fusilli with Vegetables",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Amerikan Salatası",
+        "Menu_Item_EN": "American Salad",
+        "Dietary": null,
+        "KCAL": 145.0
+    },
+    {
+        "Date": "2026-01-27",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Keşkül",
+        "Menu_Item_EN": "Keskul",
+        "Dietary": null,
+        "KCAL": 190.0
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Patatesli Rulo Börek",
+        "Menu_Item_EN": "Potato Roll Börek",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Çikolatalı Kruvasan",
+        "Menu_Item_EN": "Chocolate Croissant",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Kremalı Mantarlı Piliç Izgara",
+        "Menu_Item_EN": "Grilled Chicken with Creamy Mushroom",
+        "Dietary": null,
+        "KCAL": 345.0
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Mevsim Türlü",
+        "Menu_Item_EN": "Seasonal Mixed Vegetable Stew",
+        "Dietary": null,
+        "KCAL": 220.0
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Düğün Çorba",
+        "Menu_Item_EN": "Wedding Soup",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Etli Elbasan Tava",
+        "Menu_Item_EN": "Elbasan Pan with Meat",
+        "Dietary": null,
+        "KCAL": 355.0
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Kuru Fasulye",
+        "Menu_Item_EN": "Beans Stew",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Meyhane Pilavı",
+        "Menu_Item_EN": "Meyhane Pilaf",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Hardallı Patates Salatası",
+        "Menu_Item_EN": "Mustard Potato Salad",
+        "Dietary": null,
+        "KCAL": 155.0
+    },
+    {
+        "Date": "2026-01-28",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Şekerpare",
+        "Menu_Item_EN": "Sekerpare",
+        "Dietary": null,
+        "KCAL": 250.0
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Omlet",
+        "Menu_Item_EN": "Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Tas Kebabı",
+        "Menu_Item_EN": "Tas Kebab",
+        "Dietary": null,
+        "KCAL": 330.0
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Bezelye Yemeği",
+        "Menu_Item_EN": "Pea Dish",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ezogelin Çorba",
+        "Menu_Item_EN": "Ezogelin Soup",
+        "Dietary": null,
+        "KCAL": 185.0
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Soya Soslu Susamlı Piliç But",
+        "Menu_Item_EN": "Chicken Drumstick with Soy and Sesame",
+        "Dietary": null,
+        "KCAL": 320.0
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mantar Sote",
+        "Menu_Item_EN": "Mushroom Saute",
+        "Dietary": null,
+        "KCAL": 250.0
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Penne Makarna",
+        "Menu_Item_EN": "Penne Pasta",
+        "Dietary": null,
+        "KCAL": 285.0
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Humus",
+        "Menu_Item_EN": "Hummus",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-29",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çilekli Puding",
+        "Menu_Item_EN": "Strawberry Pudding",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Kaşarlı Omlet",
+        "Menu_Item_EN": "Cheese Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Menemen",
+        "Menu_Item_EN": "Menemen",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Simit",
+        "Menu_Item_EN": "Simit",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Piliç Emense",
+        "Menu_Item_EN": "Chicken Emince",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Karnabahar Yemeği",
+        "Menu_Item_EN": "Cauliflower Dish",
+        "Dietary": null,
+        "KCAL": 225.0
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Tarhana Çorba",
+        "Menu_Item_EN": "Tarhana Soup",
+        "Dietary": null,
+        "KCAL": 180.0
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Hasanpaşa Köfte",
+        "Menu_Item_EN": "Hasanpaşa Meatballs",
+        "Dietary": null,
+        "KCAL": 350.0
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Börülce Yemeği",
+        "Menu_Item_EN": "Black Eyed Pea Dish",
+        "Dietary": null,
+        "KCAL": 245.0
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Ankara Pilavı",
+        "Menu_Item_EN": "Ankara Pilaf",
+        "Dietary": null,
+        "KCAL": 290.0
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Havuç Tarator",
+        "Menu_Item_EN": "Carrot Tarator",
+        "Dietary": null,
+        "KCAL": 120.0
+    },
+    {
+        "Date": "2026-01-30",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Kabak Tatlısı",
+        "Menu_Item_EN": "Pumpkin Dessert",
+        "Dietary": null,
+        "KCAL": 240.0
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Haşlanmış Yumurta",
+        "Menu_Item_EN": "Boiled Eggs",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Pogaça",
+        "Menu_Item_EN": "Poğaça",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Yulaf Ezmesi",
+        "Menu_Item_EN": "Oatmeal",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Breakfast",
+        "Menu_Item_TR": "Sebzeli Omlet",
+        "Menu_Item_EN": "Vegetable Omelet",
+        "Dietary": null,
+        "KCAL": null
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Çoban Kavurma",
+        "Menu_Item_EN": "Shepherd's Saute",
+        "Dietary": null,
+        "KCAL": 300.0
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Dinner",
+        "Menu_Item_TR": "Nohut Yemeği",
+        "Menu_Item_EN": "Chickpea Dish",
+        "Dietary": null,
+        "KCAL": 270.0
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Mercimek Çorbası",
+        "Menu_Item_EN": "Lentil Soup",
+        "Dietary": null,
+        "KCAL": 165.0
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Köri Soslu Tavuk Sote",
+        "Menu_Item_EN": "Chicken Saute with Curry Sauce",
+        "Dietary": null,
+        "KCAL": 325.0
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Taze Fasulye Yemeği",
+        "Menu_Item_EN": "Green Bean Dish",
+        "Dietary": null,
+        "KCAL": 215.0
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Melek Pilavı",
+        "Menu_Item_EN": "Melek Pilaf",
+        "Dietary": null,
+        "KCAL": 280.0
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Zy.Karışık Kızartma",
+        "Menu_Item_EN": "Mixed Fried Vegetables with Olive Oil",
+        "Dietary": null,
+        "KCAL": 150.0
+    },
+    {
+        "Date": "2026-01-31",
+        "Meal": "Lunch",
+        "Menu_Item_TR": "Çikolatalı Şarlot",
+        "Menu_Item_EN": "Chocolate Charlotte",
+        "Dietary": null,
+        "KCAL": 240.0
+    }
+]
